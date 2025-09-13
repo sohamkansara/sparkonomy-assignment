@@ -1,0 +1,22 @@
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background-color: white;
+  }
+  
+  .header-container h1 {
+    font-size: 20px;
+    color: #111;
+  }
+
+  .header-icons {
+    display: flex;
+    gap: 16px; /* Adds space between the icons */
+  }
+  
+  .header-icons svg {
+    font-size: 22px; /* Controls the size of the icons */
+    color: #333;
+  }

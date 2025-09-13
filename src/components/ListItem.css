@@ -1,0 +1,52 @@
+.list-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background-color: white;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  
+  .list-item:last-child {
+    border-bottom: none;
+  }
+  
+  .list-item-icon {
+    font-size: 20px;
+    color: #5D3EBC; /* Purple color */
+    margin-right: 12px;
+  }
+  
+  .list-item-details {
+    flex-grow: 1; /* Takes up available space */
+  }
+  
+  .item-title {
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .item-time {
+    font-size: 12px;
+    color: #888;
+  }
+  
+  .list-item-value {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+  
+  .status-dot.green {
+    background-color: #28a745;
+  }
+  
+  .status-dot.orange {
+    background-color: #fd7e14;
+  }
+  

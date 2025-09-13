@@ -1,0 +1,26 @@
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed; /* Sticks to the viewport */
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-top: 1px solid #f0f0f0;
+    padding: 8px 0;
+    width: 100%;
+    max-width: 420px; /* Must match the max-width in App.css */
+    left: 50%;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+  }
+  
+  .nav-item {
+    font-size: 24px;
+    color: #aaa;
+  }
+  
+  .nav-item.active {
+    color: #5D3EBC; /* Purple color for the active icon */
+  }

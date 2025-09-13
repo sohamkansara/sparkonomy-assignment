@@ -1,0 +1,26 @@
+.metric-card {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 16px;
+    border-radius: 8px;
+    gap: 12px;
+    flex-grow: 1; /* This will help the cards share space */
+  }
+  
+  .card-icon {
+    font-size: 24px;
+    color: #888;
+  }
+  
+  .card-title {
+    font-size: 14px;
+    color: #888;
+  }
+  
+  .card-value {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111;
+  }
+  
